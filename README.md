@@ -139,20 +139,6 @@ Make sure you have **CUDA** installed if you plan to train on a GPU; otherwise t
 
 * This repository focuses on re‑implementing the core TriFA‑PRS framework and a straightforward weighted‑sum baseline.  Traditional algorithms such as SVD, k‑NN or NSGA‑II can be added in a similar fashion; however, they are beyond the scope of this introductory implementation.  Feel free to extend the code and compare with your own baselines.
 
-## Citation
-
-If you find this repository useful for your research, please cite the original paper:
-
-```
-@article{zhang2024trifa,
-  title={Balancing Fairness, Transparency, and Accuracy in AI‑Driven E‑Commerce: A Multi‑Objective Deep Learning Perspective},
-  author={Zhang, Yang and Wei, Wei},
-  journal={IEEE Access},
-  year={2024},
-  doi={10.1109/ACCESS.2024.0429000}
-}
-```
-
 ## Licence
 
 This project is released under the **MIT License**.  You are free to use, modify and redistribute it under the terms of the licence.
